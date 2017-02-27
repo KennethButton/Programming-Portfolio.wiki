@@ -15,6 +15,7 @@ Given Linux's dictionary file and the input of a pool of letters ... write a pro
 
 ## Hints
 - Linux Dictionary file is in /usr/lib/dict  
+-- Not found in location specified. Found at /usr/share/dict/american-english
 
 ## Assumptions
 - The letters being input are not to be reused unless specified.
