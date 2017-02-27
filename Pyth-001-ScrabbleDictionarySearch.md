@@ -14,4 +14,7 @@ Given Linux's dictionary file and the input of a pool of letters ... write a pro
 - **Allowed Reference resources** - None
 
 ## Hints
-- Linux Dictionary file is in /usr/lib/dict
+- Linux Dictionary file is in /usr/lib/dict  
+
+## Assumptions
+- The letters being input are not to be reused unless specified.
