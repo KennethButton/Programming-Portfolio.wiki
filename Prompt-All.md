@@ -8,6 +8,6 @@ This is a table for all prompts provided and the languages they have been comple
 
 | ID | Prompt | GoLang | Python | Date Added | Date Last Attempted* |
 |:--:|--------|:------:|:------:|:----------:|:--------------------:|
-|001 |Largest Word from Input Letter Pool|[-](GoLa-001)|[X](Pyth-001)| 2/23/17 | 2/25/17 |
+|001 |Largest Word from Input Letter Pool|[-](GoLa-001)|[X](Pyth-001-ScrabbleDictionarySearch)| 2/23/17 | 2/25/17 |
 |002 |IPv4 Validation using RegEX|[I](GoLa-002)|[-](Pyth-002)| 3/2/17 | 3/2/17 |
 |003 |Integer In, Spelled Out to String|[-](GoLa-003)|[I](Pyth-003)| 3/2/17 | 3/3/17 |
