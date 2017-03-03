@@ -23,4 +23,5 @@ Write a regex that, as best as you can, matches and validates an IPv4 address.
 
 ## Attempt History
 ### 2017 Q1  
+Mar 3, 2017 - **ACCOMPLISHED** - [PYTH-002-17Q1-1.py](PYTH-002-17Q1.py) - Attempt completed within time limit, all requirements met.
 Mar 3, 2017 - **FAILED** -  [GOLA-002-17Q1-1.go](GOLA-002-17Q1-1.go) - Attempt completed within time limit, failed to use REGEX as stipulated. 
