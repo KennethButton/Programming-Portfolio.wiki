@@ -8,5 +8,5 @@ This wiki will serve as an index to all the challenges presented, as well as a p
 - [Python 001](Pyth-001-ScrabbleDictionarySearch) - Attempts 1-5  
 [002](Prompt-002) - IPv4 Validation using Regex  
 - [GoLang 002](GoLa-002) - Attempt 1
-[003](Prompt-003) - Integer to Written Words as String
+[003](Prompt-003) - Integer to Written Words as String  
 - [Python 003](Pyth-003) - Attempt 1
