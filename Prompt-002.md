@@ -23,4 +23,4 @@ Write a regex that, as best as you can, matches and validates an IPv4 address.
 
 ## Attempt History
 ### 2017 Q1  
-Mar 3, 2017 - **STARTED** -  [GOLA-002-17Q1-1.go](GOLA-002-17Q1-1) - ATTEMPT BEGINNING 03:00am  
+Mar 3, 2017 - **FAILED** -  [GOLA-002-17Q1-1.go](GOLA-002-17Q1-1.go) - Attempt completed within time limit, failed to use REGEX as stipulated. 
